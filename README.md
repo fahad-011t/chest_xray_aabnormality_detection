@@ -19,11 +19,12 @@ NIH Clinical Center. We used a 224×224 resized copy from Kaggle. The dataset is
 included in this repository.
 
 ## Run the app
-The trained models and thresholds are already in `app/models/`.
-
-1. `cd app`
-2. `pip install -r requirements.txt`
-3. `streamlit run app.py`
+1. Download the trained models and put them in `app/models/`:
+   - [resnet50_best.pth](https://drive.google.com/file/d/1bMJnoJGUOjF1pg5dRQx22QHIj6IkxhqI/view?usp=sharing)
+   - [densenet121_best.pth](https://drive.google.com/file/d/1b7TfRZ5gSfZmHapLyy1M05mzvVSa95Ls/view?usp=sharing)
+2. `cd app`
+3. `pip install -r requirements.txt`
+4. `streamlit run app.py
 
 ## Training
 Open `notebook/Chest_Xray_project.ipynb` in Google Colab with a T4 GPU.
