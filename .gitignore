@@ -1,0 +1,31 @@
+# data 
+*.zip
+*.npy
+data/
+images224/
+
+# result files made by the notebook
+*.csv
+*.png
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Kaggle key and other secrets
+kaggle.json
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
